@@ -91,9 +91,9 @@ const ProjectsPage = () => {
                 <div className="mb-4 flex h-14 w-14 items-center justify-center rounded-full border border-white/10 bg-white/5">
                   <FolderGit2 className="h-7 w-7 text-neutral-400" />
                 </div>
-                <h3 className="mb-2 text-xl font-semibold text-white">
+                <h2 className="mb-2 text-xl font-semibold text-white">
                   No projects in this category
-                </h3>
+                </h2>
                 <p className="max-w-md text-sm leading-relaxed text-neutral-400">
                   Try another category to explore published projects and their source code.
                 </p>
@@ -119,7 +119,7 @@ const ProjectsPage = () => {
                       fill
                       sizes="(max-width: 767px) 90vw, (max-width: 1023px) 42vw, (max-width: 1250px) 36vw, 466px"
                       src={project.image}
-                      alt=""
+                      alt={`${project.title} — ${project.coverLabel}`}
                       loading="lazy"
                       className={`h-full w-full object-cover ${styles.cover}`}
                     />

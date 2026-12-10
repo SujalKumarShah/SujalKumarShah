@@ -39,6 +39,12 @@ const page = () => {
                     description: SITE_DESCRIPTION,
                     inLanguage: "en",
                     isPartOf: { "@id": WEBSITE_ID },
+                    primaryImageOfPage: {
+                      "@type": "ImageObject",
+                      url: `${SITE_URL}/opengraph.png`,
+                      width: 1200,
+                      height: 630,
+                    },
                     mainEntity: {
                       "@type": "Person",
                       "@id": PERSON_ID,
