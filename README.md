@@ -30,8 +30,8 @@ I'm **Sujal Kumar Shah**, a software developer focused on **C++ & algorithms**, 
 <p align="center">
   <a href="https://github.com/SujalKumarShah">
     <picture>
-      <source media="(max-width: 600px)" srcset="assets/readme/activity-compact-cbefc65c5cf5.svg" />
-      <img src="assets/readme/activity-f325e76b653d.svg" width="880" alt="18 profile contributions of all types and 6 active days in the past year. Separately, 91 all-time commits in owned public repositories. Monthly contribution chart." />
+      <source media="(max-width: 600px)" srcset="assets/readme/activity-compact-989992b2cb80.svg" />
+      <img src="assets/readme/activity-4ee5f72f5381.svg" width="880" alt="18 profile contributions of all types and 6 active days in the past year. Separately, 92 all-time commits in owned public repositories. Monthly contribution chart." />
     </picture>
   </a>
 </p>
