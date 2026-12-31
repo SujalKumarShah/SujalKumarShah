@@ -3,11 +3,6 @@
   "calendar": {
     "days": [
       {
-        "date": "2025-12-31",
-        "count": 0,
-        "level": 0
-      },
-      {
         "date": "2026-01-01",
         "count": 0,
         "level": 0
@@ -1826,19 +1821,24 @@
         "date": "2026-12-30",
         "count": 0,
         "level": 0
+      },
+      {
+        "date": "2026-12-31",
+        "count": 0,
+        "level": 0
       }
     ],
-    "from": "2025-12-31",
-    "to": "2026-12-30",
+    "from": "2026-01-01",
+    "to": "2026-12-31",
     "timeZone": "Asia/Kolkata",
-    "fetchedAt": "2026-12-30T06:57:11.256Z"
+    "fetchedAt": "2026-12-31T06:59:20.706Z"
   },
   "repositories": {
     "repos": [
       {
         "name": "SujalKumarShah",
         "href": "https://github.com/SujalKumarShah/SujalKumarShah",
-        "count": 89
+        "count": 90
       },
       {
         "name": "Hackathon-ab-talks",
@@ -1853,7 +1853,7 @@
     ],
     "scope": "all-time",
     "source": "github-default-branches",
-    "fetchedAt": "2026-12-30T06:57:11.202Z"
+    "fetchedAt": "2026-12-31T06:59:20.727Z"
   },
   "languages": {
     "lines": {
@@ -1888,7 +1888,7 @@
       },
       {
         "repository": "SujalKumarShah/SujalKumarShah",
-        "commit": "7fa3435e556b803e4e4c4023a99d7ff793cb5d0c",
+        "commit": "9501169aa56942362a6de3ff57244a5aa01f2f96",
         "lines": {
           "TypeScript": 3442,
           "JavaScript": 1526,
@@ -1898,7 +1898,7 @@
         }
       }
     ],
-    "fetchedAt": "2026-12-30T06:57:17.349142+00:00",
+    "fetchedAt": "2026-12-31T06:59:27.260483+00:00",
     "counter": "cloc 2.10",
     "scope": "public-non-fork-default-branches"
   }
